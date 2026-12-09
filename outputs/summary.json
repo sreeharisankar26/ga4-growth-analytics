@@ -1,0 +1,38 @@
+{
+  "synthetic": false,
+  "input": "sessions.csv",
+  "window": [
+    "2020-11-01",
+    "2021-01-31"
+  ],
+  "weeks_in_window": 13.0,
+  "data_quality": {
+    "sessions": 360129,
+    "users": 270154,
+    "purchase_sessions": 4848,
+    "purchase_sessions_without_begin_checkout": 3,
+    "purchase_sessions_without_add_to_cart": 2000,
+    "purchase_sessions_outside_strict_funnel": 2000,
+    "purchase_sessions_with_zero_revenue": 804,
+    "unknown_channel_session_share": 0.35077708265649254
+  },
+  "overall_session_conversion": 0.013461842839649126,
+  "revenue_total_usd": 308830.0,
+  "weakest_step": {
+    "from_step": "View item",
+    "to_step": "Add to cart",
+    "conversion": 0.19700077901843677,
+    "ci": [
+      0.1942070098056217,
+      0.19982477157529852
+    ]
+  },
+  "weakest_step_sessions_per_week": 5924.615384615385,
+  "paths": {
+    "users": 270154,
+    "converters": 4419,
+    "converter_share_multi_session": 0.5270423172663499,
+    "converter_share_multi_channel": 0.2781172210907445,
+    "median_sessions_to_convert": 2.0
+  }
+}

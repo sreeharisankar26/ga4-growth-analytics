@@ -1,0 +1,8 @@
+data/
+outputs_synthetic/
+__pycache__/
+.pytest_cache/
+*.pyc
+wheels/
+_to_delete/
+.venv/

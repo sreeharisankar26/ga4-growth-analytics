@@ -1,0 +1,201 @@
+path,converted,users
+Unknown,0,86868
+Organic Search,0,67876
+Direct,0,47187
+Referral,0,13375
+Unknown > Unknown,0,7309
+Paid Search,0,5966
+Organic Search > Organic Search,0,5923
+Direct > Direct,0,3317
+Organic Search > Unknown,0,2005
+Direct > Unknown,0,1516
+Unknown > Unknown > Unknown,0,1329
+Referral > Referral,0,1199
+Organic Search > Organic Search > Organic Search,0,1115
+Direct > Organic Search,0,1016
+Organic Search > Direct,0,1012
+Organic Search,1,1007
+Unknown > Organic Search,0,851
+Organic Search > Referral,0,736
+Referral,1,603
+Direct > Direct > Direct,0,599
+Direct > Referral,0,524
+Referral > Unknown,0,486
+Unknown > Unknown > Unknown > Unknown,0,478
+Referral > Organic Search,0,396
+Unknown > Referral,0,379
+Affiliate,0,376
+Unknown > Direct,0,373
+Organic Search > Organic Search > Organic Search > Organic Search,0,358
+Direct,1,342
+Organic Search > Unknown > Unknown,0,325
+Direct > Unknown > Unknown,0,321
+Paid Search > Paid Search,0,285
+Referral > Direct,0,268
+Organic Search > Organic Search,1,241
+Referral > Referral > Referral,0,239
+Direct > Organic Search > Organic Search,0,206
+Organic Search > Organic Search > Unknown,0,206
+Unknown > Unknown > Unknown > Unknown > Unknown,0,199
+Paid Search > Unknown,0,186
+Direct > Direct > Direct > Direct,0,179
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,0,162
+Direct > Direct > Unknown,0,155
+Direct > Direct,1,139
+Organic Search > Referral > Referral,0,138
+Unknown > Organic Search > Organic Search,0,136
+Paid Search > Organic Search,0,136
+Affiliate > Affiliate,0,135
+Organic Search > Organic Search > Referral,0,128
+Unknown > Unknown > Organic Search,0,125
+Organic Search > Unknown > Organic Search,0,113
+Paid Search > Direct,0,113
+Direct > Direct > Organic Search,0,110
+Organic Search > Organic Search > Organic Search,1,108
+Organic Search > Organic Search > Direct,0,107
+Direct > Referral > Referral,0,100
+Referral > Referral,1,95
+Referral > Unknown > Unknown,0,95
+Organic Search > Unknown > Unknown > Unknown,0,94
+Unknown,1,94
+Unknown > Referral > Referral,0,93
+Unknown > Unknown > Unknown > Unknown > Unknown > Unknown,0,91
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,0,91
+Organic Search > Direct > Direct,0,88
+Direct > Unknown > Unknown > Unknown,0,87
+Direct > Direct > Direct > Direct > Direct,0,85
+Referral > Referral > Referral > Referral,0,80
+Direct > Direct > Direct,1,78
+Referral > Organic Search > Organic Search,0,76
+Paid Search > Referral,0,76
+Unknown > Unknown > Referral,0,72
+Unknown > Unknown,1,70
+Organic Search > Paid Search,0,70
+Organic Search > Direct > Unknown,0,66
+Direct > Direct > Unknown > Unknown,0,64
+Organic Search > Direct > Organic Search,0,64
+Email,0,64
+Organic Search > Referral > Organic Search,0,61
+Direct > Direct > Organic Search > Organic Search,0,61
+Direct > Direct > Referral,0,60
+Direct > Organic Search > Organic Search > Organic Search,0,60
+Direct > Organic Search > Unknown,0,59
+Unknown > Organic Search > Unknown,0,59
+Organic Search > Organic Search > Organic Search > Unknown,0,59
+Direct > Unknown > Organic Search,0,56
+Unknown > Organic Search > Organic Search > Organic Search,0,55
+Referral > Referral > Referral,1,55
+Unknown > Unknown > Unknown > Unknown > Unknown > Unknown > Unknown,0,55
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,0,53
+Referral > Referral > Unknown,0,52
+Referral > Referral > Organic Search,0,50
+Unknown > Direct > Direct,0,49
+Organic Search > Organic Search > Unknown > Unknown,0,48
+Organic Search > Organic Search > Organic Search > Organic Search,1,48
+Organic Search > Unknown > Referral,0,48
+Unknown > Unknown > Organic Search > Organic Search,0,47
+Organic Search > Unknown > Unknown > Unknown > Unknown,0,46
+Organic Search > Unknown > Direct,0,46
+Direct > Unknown > Unknown > Unknown > Unknown,0,46
+Organic Search > Referral,1,44
+Direct > Direct > Direct > Direct > Direct > Direct,0,43
+Referral > Organic Search,1,43
+Referral > Referral > Referral > Referral > Referral,0,41
+Unknown > Referral > Unknown,0,40
+Direct > Paid Search,0,40
+Unknown > Unknown > Direct,0,39
+Unknown > Unknown > Unknown > Unknown > Unknown > Unknown > Unknown > Unknown,0,39
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,1,39
+Affiliate > Unknown,0,39
+Direct > Organic Search,1,38
+Direct > Organic Search > Organic Search > Organic Search > Organic Search,0,37
+Organic Search > Unknown,1,37
+Organic Search > Direct,1,37
+Direct > Organic Search > Referral,0,36
+Organic Search > Organic Search > Referral > Referral,0,36
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,0,36
+Paid Search,1,34
+Organic Search > Referral > Unknown,0,34
+Direct > Direct > Direct > Direct,1,34
+Unknown > Unknown > Unknown > Organic Search,0,33
+Organic Search > Affiliate,0,33
+Referral > Unknown > Organic Search,0,33
+Direct > Unknown > Direct,0,32
+Direct > Direct > Direct > Unknown,0,32
+Paid Search > Paid Search > Paid Search,0,32
+Paid Search > Organic Search > Organic Search,0,32
+Unknown > Referral > Referral > Referral,0,31
+Direct > Referral > Referral > Referral,0,31
+Organic Search > Organic Search > Organic Search > Referral,0,30
+Unknown > Organic Search > Organic Search > Organic Search > Organic Search,0,30
+Direct > Organic Search > Direct,0,30
+Paid Search > Unknown > Unknown,0,29
+Organic Search > Referral > Referral > Referral,0,29
+Affiliate > Organic Search,0,28
+Direct > Referral,1,27
+Organic Search > Unknown > Organic Search > Organic Search,0,27
+Referral > Organic Search > Organic Search > Organic Search,0,27
+Organic Search > Organic Search > Unknown > Unknown > Unknown,0,26
+Unknown > Unknown > Unknown > Unknown > Unknown > Unknown > Unknown > Unknown > Unknown,0,26
+Affiliate > Direct,0,26
+Direct > Direct > Referral > Referral,0,26
+Unknown > Organic Search > Referral,0,25
+Referral > Unknown > Referral,0,25
+Direct > Referral > Organic Search,0,25
+Affiliate > Affiliate > Affiliate,0,25
+Direct > Unknown > Organic Search > Organic Search,0,25
+Referral > Unknown > Unknown > Unknown,0,25
+Unknown > Unknown > Referral > Referral,0,25
+Unknown > Direct > Unknown,0,24
+Unknown > Direct > Organic Search,0,24
+Unknown > Unknown > Unknown > Unknown,1,24
+Unknown > Unknown > Unknown,1,24
+Direct > Referral > Unknown,0,24
+Unknown > Affiliate,0,24
+Referral > Organic Search > Unknown,0,24
+Unknown > Paid Search,0,23
+Direct > Organic Search > Unknown > Unknown,0,23
+Organic Search > Organic Search > Organic Search > Unknown > Unknown,0,23
+Organic Search > Organic Search > Referral,1,23
+Direct > Unknown > Referral,0,23
+Organic Search > Direct > Unknown > Unknown,0,22
+Unknown > Organic Search > Unknown > Unknown,0,22
+Unknown > Unknown > Organic Search > Organic Search > Organic Search,0,22
+Referral > Unknown,1,22
+Direct > Unknown > Unknown > Unknown > Unknown > Unknown,0,22
+Direct > Direct > Unknown > Unknown > Unknown,0,22
+Direct > Direct > Organic Search > Organic Search > Organic Search,0,22
+Organic Search > Referral > Direct,0,21
+Direct > Direct > Direct > Organic Search,0,21
+Unknown > Referral > Organic Search,0,20
+Referral > Referral > Referral > Referral,1,20
+Organic Search > Direct > Referral,0,20
+Referral > Direct,1,20
+Direct > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,0,20
+Organic Search > Unknown > Unknown > Organic Search,0,20
+Organic Search > Organic Search > Unknown > Organic Search,0,19
+Organic Search > Organic Search > Direct > Direct,0,19
+Referral > Referral > Referral > Referral > Referral > Referral,0,19
+Unknown > Organic Search,1,19
+Organic Search > Organic Search > Organic Search > Direct,0,19
+Referral > Referral > Organic Search > Organic Search,0,19
+Direct > Organic Search > Organic Search,1,19
+Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search > Organic Search,0,19
+Unknown > Referral > Unknown > Unknown,0,19
+Unknown > Organic Search > Direct,0,19
+Referral > Direct > Direct,0,19
+Organic Search > Direct > Organic Search > Organic Search,0,18
+Referral > Referral > Unknown > Unknown,0,18
+Referral > Paid Search,0,18
+Referral > Organic Search > Referral,0,18
+Direct > Direct > Direct > Direct > Direct > Direct > Direct,0,17
+Direct > Direct > Direct > Direct > Direct,1,17
+Affiliate > Referral,0,17
+Organic Search > Unknown > Unknown,1,17
+Organic Search > Unknown > Unknown > Unknown > Unknown > Unknown,0,16
+Direct > Unknown > Unknown,1,16
+Direct > Referral > Direct,0,16
+Unknown > Unknown > Unknown > Unknown > Unknown > Unknown > Unknown > Unknown > Unknown > Unknown,0,16
+Direct > Direct > Direct > Direct > Direct > Direct > Direct > Direct,0,16
+Organic Search > Referral > Organic Search > Organic Search,0,16
+Referral > Direct > Referral,0,15

@@ -1,0 +1,10 @@
+pandas>=2.1
+pyarrow
+numpy
+scipy
+statsmodels
+plotly
+streamlit>=1.40
+google-cloud-bigquery
+db-dtypes
+pytest
